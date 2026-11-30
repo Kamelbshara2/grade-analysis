@@ -2,7 +2,7 @@ import { NavLink } from 'react-router-dom'
 import {
   LayoutDashboard, Upload, BarChart2, BarChart3, TrendingUp,
   Target, GitCompare, Settings,
-  User, BookMarked, GraduationCap, Printer,
+  User, BookMarked, GraduationCap, Printer, ClipboardCheck,
 } from 'lucide-react'
 import { t } from '@/i18n/translations'
 import type { Language } from '@/types'
@@ -40,7 +40,8 @@ const NAV_GROUPS = [
     labelAr: 'ضمان الجودة',
     labelEn: 'Quality',
     items: [
-      { to: '/gap', icon: Target, key: 'nav_gap' as const },
+      { to: '/gap',             icon: Target,         key: 'nav_gap' as const },
+      { to: '/self-assessment', icon: ClipboardCheck, key: 'nav_self_assessment' as const },
     ],
   },
   {

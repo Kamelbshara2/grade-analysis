@@ -14,6 +14,7 @@ import PrintReport from '@/pages/PrintReport'
 import Standard11 from '@/pages/Standard11'
 import Standard12 from '@/pages/Standard12'
 import Standard13 from '@/pages/Standard13'
+import SelfAssessment from '@/pages/SelfAssessment'
 import Login from '@/pages/Login'
 import type { Language } from '@/types'
 import { getCurrentLanguage, setLanguage } from '@/i18n/translations'
@@ -93,6 +94,7 @@ export default function App() {
           <Route path="/standard11" element={<Standard11 lang={lang} />} />
           <Route path="/standard12" element={<Standard12 lang={lang} />} />
           <Route path="/standard13" element={<Standard13 lang={lang} />} />
+          <Route path="/self-assessment" element={<SelfAssessment lang={lang} />} />
         </Route>
       </Routes>
     </BrowserRouter>
